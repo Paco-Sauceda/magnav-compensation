@@ -1,0 +1,8 @@
+data/*.h5
+data/*.pdf
+data/*.zip
+data/readmes/
+.venv/
+results/*.npz
+__pycache__/
+page/

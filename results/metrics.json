@@ -1,0 +1,454 @@
+{
+  "samples": {
+    "train": 76529,
+    "val": 9673,
+    "test": 43431
+  },
+  "dropped_samples": 162,
+  "tl": {
+    "fluxgate": "flux_d",
+    "ridge": 0.0
+  },
+  "direct": {
+    "winner": {
+      "features": "TL terms + attitude + currents/voltages",
+      "hidden": [
+        32
+      ],
+      "alpha": 0.001
+    },
+    "test_rmse_per_seed": [
+      97.1,
+      102.3,
+      98.6,
+      92.8,
+      123.5
+    ],
+    "grid": [
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.001,
+        "train": 74.4,
+        "val": 79.7,
+        "test": 133.8
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.01,
+        "train": 74.1,
+        "val": 78.8,
+        "test": 132.3
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.1,
+        "train": 73.7,
+        "val": 63.7,
+        "test": 118.7
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "train": 69.2,
+        "val": 73.5,
+        "test": 140.6
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "train": 69.6,
+        "val": 72.6,
+        "test": 136.2
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "train": 73.2,
+        "val": 65.8,
+        "test": 115.4
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.001,
+        "train": 66.9,
+        "val": 70.6,
+        "test": 131.9
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "train": 65.5,
+        "val": 67.2,
+        "test": 131.0
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "train": 74.0,
+        "val": 69.7,
+        "test": 120.5
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.001,
+        "train": 25.9,
+        "val": 57.0,
+        "test": 97.1
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.01,
+        "train": 23.3,
+        "val": 61.9,
+        "test": 96.4
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.1,
+        "train": 25.6,
+        "val": 60.8,
+        "test": 101.7
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "train": 24.8,
+        "val": 59.0,
+        "test": 90.7
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "train": 19.5,
+        "val": 64.0,
+        "test": 93.0
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "train": 24.5,
+        "val": 57.4,
+        "test": 104.4
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.001,
+        "train": 21.9,
+        "val": 61.5,
+        "test": 82.4
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "train": 19.3,
+        "val": 64.2,
+        "test": 83.3
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "train": 24.6,
+        "val": 63.2,
+        "test": 102.5
+      }
+    ]
+  },
+  "residual": {
+    "winner": {
+      "features": "TL terms + attitude + currents/voltages",
+      "hidden": [
+        32
+      ],
+      "alpha": 0.001
+    },
+    "test_rmse_per_seed": [
+      61.3,
+      75.4,
+      59.2,
+      76.7,
+      70.6
+    ],
+    "grid": [
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.001,
+        "train": 66.7,
+        "val": 70.9,
+        "test": 118.8
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.01,
+        "train": 66.7,
+        "val": 72.3,
+        "test": 119.7
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.1,
+        "train": 66.8,
+        "val": 71.8,
+        "test": 118.4
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "train": 58.4,
+        "val": 77.2,
+        "test": 137.4
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "train": 58.3,
+        "val": 77.5,
+        "test": 142.6
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "train": 59.2,
+        "val": 72.5,
+        "test": 139.6
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.001,
+        "train": 52.1,
+        "val": 77.1,
+        "test": 144.7
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "train": 52.8,
+        "val": 71.9,
+        "test": 146.2
+      },
+      {
+        "features": "TL terms + attitude",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "train": 55.2,
+        "val": 71.2,
+        "test": 139.5
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.001,
+        "train": 15.7,
+        "val": 46.1,
+        "test": 61.3
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.01,
+        "train": 15.8,
+        "val": 46.3,
+        "test": 60.7
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          32
+        ],
+        "alpha": 0.1,
+        "train": 16.2,
+        "val": 47.6,
+        "test": 77.3
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "train": 12.6,
+        "val": 57.4,
+        "test": 91.6
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "train": 12.7,
+        "val": 56.4,
+        "test": 93.5
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "train": 13.9,
+        "val": 56.6,
+        "test": 91.7
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.001,
+        "train": 11.1,
+        "val": 65.5,
+        "test": 103.9
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.01,
+        "train": 11.8,
+        "val": 63.8,
+        "test": 102.9
+      },
+      {
+        "features": "TL terms + attitude + currents/voltages",
+        "hidden": [
+          128,
+          64
+        ],
+        "alpha": 0.1,
+        "train": 14.8,
+        "val": 59.3,
+        "test": 96.2
+      }
+    ]
+  },
+  "results_rmse_nT": {
+    "Offset only": {
+      "train": 1185.4,
+      "val": 1251.3,
+      "test": 950.5
+    },
+    "Tolles-Lawson": {
+      "train": 80.9,
+      "val": 63.3,
+      "test": 113.9
+    },
+    "Neural net": {
+      "train": 21.3,
+      "val": 62.0,
+      "test": 94.3
+    },
+    "Tolles-Lawson + NN": {
+      "train": 14.4,
+      "val": 51.5,
+      "test": 62.5
+    }
+  }
+}
